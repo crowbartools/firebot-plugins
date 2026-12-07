@@ -1,0 +1,15 @@
+name: Refresh plugin cache on plugin updates
+
+on:
+    workflow_dispatch:
+    push:
+        branches: [main]
+
+jobs:
+    refresh:
+        name: Refresh cache
+        runs-on: ubuntu-latest
+        steps:
+            - name: Run refresh
+              run: |
+                  curl -H "x-api-key: ${{ secrets.CROWBAR_API_KEY }}" https://api.crowbar.tools/v1/plugins/refresh
