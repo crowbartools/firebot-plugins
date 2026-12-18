@@ -1,0 +1,35 @@
+{
+    "name": "Tiltify Integration",
+    "author": "alastor_",
+    "description": "An Integration to receive events from Tiltify campaigns",
+    "version": "3.1.1",
+    "downloadUrl": "https://github.com/Alastor-git/firebot-tiltify/releases/download/3.1.1/firebot-tiltify.js",
+    "sha256": "56ceef1d959495dafd7d3fe2ad01ad41fc71e867c236bf5e1e2c2882c5192916",
+    "releaseDate": "2026-12-12T23:01:16.778Z",
+    "type": "single-file",
+    "icon": {
+        "type": "custom",
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiDAAAAOVBMVEVHcEwiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQiIyQYhrNOAAAAEnRSTlMA+vRJGs14A+tYbdqLvTEMrZ3NwaVxAAABTElEQVRIx+2WSZaFIAxFQ+illf0vtvR/UVCw0GnVG3q8EELIC8AmRq0zCkm6iKAyzlIGtZjgmG6FXJSQ1DwNiGu5EwLTkFDITJA0KLIxGtOwUH9OztMD8TUHIj2SGNlEWS1MuQ2tTqKMOueCrOH7nUEKtgSEZ17P9a26AFX4FlxB0KN21P41fvKqjyXAVCfLCn6Khhw5KoIxcCynfFV2gW0hzkwGXfwGR9zmXKs5RBNdcToEcodsIaoqg3DKZkvSxzLzcC6GpkLsIInT0GHKC4fT05utpkxeEN9FvpyhF2RKt0giGaFCexbkci1mFJnWLXmMddH9hjT0j/xphDxFCOBTBEE9RVTZ+sYQUzbYXbnVNH3EVW08a/4+/tBabmnjFHv21vbQxSyaloSWejqTnvO1jQ8V6RrfG3t9YeJvRoUXA8mbsefNcPVshPsBF0KC1Pm+xo8AAAAASUVORK5CYII=",
+        "backgroundColor": "#a106de"
+    },
+    "category": "stream-services",
+    "features": [
+        "integrations",
+        "variables",
+        "events"
+    ],
+    "tags": [
+        "donation",
+        "donations",
+        "alerts",
+        "tiltify",
+        "fundraising",
+        "charity"
+    ],
+    "repo": "https://github.com/Alastor-git/firebot-tiltify",
+    "support": "https://github.com/Alastor-git/firebot-tiltify/issues",
+    "minimumFirebotVersion": {
+        "major": 5,
+        "minor": 67
+    }
+}
